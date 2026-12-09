@@ -1,0 +1,7 @@
+- installed python 3.15.3 at C:\Users\mprasanth\AppData\Local\Programs\Python\Python315\Scripts
+- In the bottom right corner of VS Code, click on UTF-16 LE.
+- A menu will pop up at the top of the screen, select "Save with Encoding" (Save with Encoding).
+- In the list that appears, select UTF-8 (note: choose UTF-8, don't choose UTF-8 with BOM).
+- Save the file, then run your Python command again in the terminal.
+- Open Windows Settings → Apps → Advanced app settings → App execution aliases.
+- In the list, find python.exe and python3.exe (usually displayed as "App Installer"), and toggle their switches to Off .
