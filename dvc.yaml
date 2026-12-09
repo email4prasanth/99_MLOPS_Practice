@@ -1,7 +1,8 @@
 stages:
-  data_collection:
-    cmd: python .\src\data_collection.py
+  data_preparation:
+    cmd: py .\src\data_preparation.py
     deps:
-    - .\src\data_collection.py
+    - .\src\data_preparation.py
     outs:
+    - .\data\processed
     - .\data\raw

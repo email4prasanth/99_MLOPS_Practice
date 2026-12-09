@@ -1,6 +1,6 @@
 # data collection
 # libraries, load data, read params, save split data
-# installed python 3.15.3 at C:\Users\mprasanth\AppData\Local\Programs\Python\Python315\Scripts
+
 
 import pandas as pd
 import os

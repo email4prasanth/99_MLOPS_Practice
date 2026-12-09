@@ -1,0 +1,69 @@
+schema: '2.0'
+stages:
+  data_collection:
+    cmd: py .\src\data_collection.py
+    deps:
+    - path: .\src\data_collection.py
+      hash: md5
+      md5: 1fcc95795862bb0a6020704a71e4da58
+      size: 1850
+    outs:
+    - path: .\data\raw
+      hash: md5
+      md5: 0debaed4f1f586b1334dc881b9aabd9c.dir
+      size: 540564
+      nfiles: 2
+  data_processing:
+    cmd: py .\src\data_preparation.py
+    deps:
+    - path: .\data\raw
+      hash: md5
+      md5: 0debaed4f1f586b1334dc881b9aabd9c.dir
+      size: 540564
+      nfiles: 2
+    - path: .\src\data_preparation.py
+      hash: md5
+      md5: 5b54bb993a7097de991eb6adf3866fed
+      size: 1413
+    outs:
+    - path: .\data\processed
+      hash: md5
+      md5: 04d700db23927750a62213d6eb5eedc5.dir
+      size: 579290
+      nfiles: 2
+  data_preprocessing:
+    cmd: py .\src\data_preprocessing.py
+    deps:
+    - path: .\data\raw
+      hash: md5
+      md5: 0debaed4f1f586b1334dc881b9aabd9c.dir
+      size: 540564
+      nfiles: 2
+    - path: .\src\data_preprocessing.py
+      hash: md5
+      md5: 6d67129c8212327dce42d2fc5ab827ad
+      size: 1333
+    outs:
+    - path: .\data\processed
+      hash: md5
+      md5: 33ffc8325ef4b1467de826245912c355.dir
+      size: 579243
+      nfiles: 2
+  data_preparation:
+    cmd: py .\src\data_preparation.py
+    deps:
+    - path: .\src\data_preparation.py
+      hash: md5
+      md5: 580579a844f2a878a0a06ab388d741e7
+      size: 2871
+    outs:
+    - path: .\data\processed
+      hash: md5
+      md5: 8edebde68551a6e30a088df235c84a00.dir
+      size: 579649
+      nfiles: 2
+    - path: .\data\raw
+      hash: md5
+      md5: 39ba0048418331f39124b73ae20c724c.dir
+      size: 540564
+      nfiles: 2
